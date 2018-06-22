@@ -7,4 +7,3 @@ O protocolo de testes do Hydra esta dividido em três fases:
 # Fase 1: Analises dos Casos Base
 Nesta primeira fase o plugin sera testado com quatro casos reais. As profundidades das analises para cada um dos casos são apresentadas na figura 1. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
 
-
