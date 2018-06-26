@@ -40,3 +40,9 @@ O quarto subgrupo é das análises, formado somente pelo item análises (figura 
 Figura 6: Análises paramétricas das análises
 
 Salienta-se que em cada caso será realizada uma unica analise, desta forma evitam-se testes muito extensos. Alem disso, para cada caso analisado o restante das condições iniciais serão mantidas conforme foram especificadas no correspondente caso base. Dessa forma no total teremos 16 análises/caso base num total de 64 (16*4) analises simuladas. As profundidades destas análises são apresentadas na figura 7.
+
+![profundiaddes das analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/h_analises.png)
+
+Figura 7: Profundidades das analises
+
+# Fase 3: Análises de eventos na interface gráfica (GUI)
