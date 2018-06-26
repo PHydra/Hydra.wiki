@@ -5,7 +5,7 @@ O protocolo de testes do Hydra está dividido em três fases:
 * Fase 3: Análises de eventos na interface gráfica (GUI).
 
 # Fase 1: Análises dos Casos Base
-Nesta primeira fase o plugin será testado com quatro casos reais. As profundidades das análises para cada um dos casos são apresentadas na figura 1. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
+Nesta fase inicial, o plugin será testado com quatro casos reais. As profundidades das análises para cada um dos casos são apresentadas na figura 1. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
 
 ![Profundidades das analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/h_analises.png)
 
@@ -45,7 +45,7 @@ Salienta-se que em cada caso será realizada uma unica analise, desta forma evit
 
 Figura 7: Profundidades das analises
 
-# Fase 3: Análises de eventos na interface gráfica (GUI)
+# Fase 3: Análises de Eventos na Interface Gráfica (GUI)
 Nesta fase será testada a interface gráfica. Os testes estão divididos em dois grandes grupos: Testes relacionados aos eventos dos botões e testes relacionados à comunicação de dados na interface.
 
 ## Fase 3.1: Testes Relacionados aos Eventos dos Botões
@@ -64,5 +64,23 @@ O objetivo é testar individualmente os eventos de cada uma dos botões, dentro 
  11. Fechar ou abrir a janela
  12. Ok, continuar e Cancelar
 
-Para realizar este teste 
+Para realizar este teste cada arquivo base deve ser aprovado em cada um dos 12 eventos.
 
+## Fase 3.2: Testes Relacionados à comunicação de dados na interface
+A interface gráfica troca informação constantemente entre os itens, por exemplo, ao adicionar um tubo novo no item _Tubos_ é adicionando uma nova opção na coluna "OD (pol)" da tabela Dados gerais no item _Tubos e Sapatas_. Da mesma forma, ao remover o tubo novo criando no item _Tubos_ é eliminada a opção na coluna "OD (pol)". O objetivo deste teste é conferir que este tipo de comunição esteja sendo realizado corretamente. Existem três difrentes mecanismos de comunicação na interface:
+
+1. Comunicação entre os itens Tubos-Seção Trasnversal-Tubos e Sapatas-Etapas e Eventos
+3. Comunicação entre os itens Rochas-Litologia
+4. Cominicação entre os intes Perfil Térmico-Etapas e Eventos
+
+### Fase 3.2.1: Teste de comunicação entre os itens Tubos-Seção Trasnversal-Tubos e Sapatas-Etapas e Eventos
+
+O teste segue a seguinte sequencia de passos:
+
+1. Adcionar um Grau novo no item _Tubos_
+2. Adicionar um tubo novo no item _Tubos_, cujo grau é o criado no passo 1
+3. Adicionar um nova seção transversal no item _Seção Transversal_
+4. Verificar que as opções criadas nos passos 1 e 3 estão disponiveis nas Tabelas "Dados Gerais" e "Dados Especificos" do item _Tubos e Sapatas_ 
+5. Criar uma fase nova com o tubo novo criado nos passso 1 e 2 e depois verificar que a fase foi criada na tabela Etapas do item _Etapas e Eventos_
+5.Remover o tubo novo e seção nova criado e verificar que as opções não existem mais nas tabelas "Dados Gerais" e "Dados Especificos" e na tabela Etapas do item _Etapas e Eventos_.
+6. Remover uma fase na tabela Dados gerais no item _Tubos e Sapatas_ e verificar que a fase não existe mais na tabela Etapas do item _Etapas e Eventos_
