@@ -84,3 +84,17 @@ O teste segue a seguinte sequencia de passos:
 5. Criar uma fase nova com o tubo novo criado nos passso 1 e 2 e depois verificar que a fase foi criada na tabela Etapas do item _Etapas e Eventos_
 5.Remover o tubo novo e seção nova criado e verificar que as opções não existem mais nas tabelas "Dados Gerais" e "Dados Especificos" e na tabela Etapas do item _Etapas e Eventos_.
 6. Remover uma fase na tabela Dados gerais no item _Tubos e Sapatas_ e verificar que a fase não existe mais na tabela Etapas do item _Etapas e Eventos_
+
+### Fase 3.2.2:Comunicação entre os itens Rochas-Litologia
+
+O teste segue a seguinte sequencia de passos:
+
+1. Adicionar uma rocha nova no item _Rochas_
+2. Verificar que a rocha no aparece na lista de opções da coluna Rochas no item _Litologia_
+3. Remover a rocha no criada no passo 1 e verifcar que a opção não aparece mais na lista de opções do passo 2
+
+### Fase 3.2.3:Comunicação entre os intes Perfil Térmico-Etapas e Eventos
+
+1. Criar um novo perfil térmico no item _Pérfil Térmico_
+2. Verificar que esta opção do passo 1 aparece na coluna pérfil térmico das tabelas Poço Aberto e Poço Revestido no item _Etapas e Eventos_.
+3. Verificar que esta opção do passo 1 aparece na lista de opções na hora de criar um novo evento.
