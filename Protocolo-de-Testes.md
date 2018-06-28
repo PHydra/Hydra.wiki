@@ -5,11 +5,31 @@ O protocolo de testes do Hydra está dividido em três fases:
 * Fase 3: Análises de eventos na interface gráfica (GUI).
 
 # Fase 1: Análises dos Casos Base
-Nesta fase inicial, o plugin será testado com quatro casos reais. As profundidades das análises para cada um dos casos são apresentadas na figura 1. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
+Nesta fase inicial, o plugin será testado com quatro casos reais, cada um para um tempo total de 30 anos. Os esquemas de poço são apresentados na figura 1. Estes esquemas apresentam o detalhe da litoliga os revestimentos e as profunidades de assentamento das sapatas.
+
+
+![Esquemas de poço](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/Esquemas%20de%20po%C3%A7o_completo.png)
+
+A seguir será apresentado um resumo das principais suposições realizadas para cada caso.
+
+* **Caso A**:  Este caso consiste de cinco revestimentos: um condutor (30 pol), um revestimento de superficie (20 pol) e tres revestimentos de produção (13.625-9.875-7 pol). A litologia esta composta principalmente de folheho, marga, carbonato e sal (Halita). A tensão de sobrecarga no topo do sal é de 16.11 ppg e na base de 16.25 ppg. A temperatura no fundo do mar é de 26.6 C, no topo do sal de 110 C e na base do sal de 114 C. Para o poço aberto os eventos de troca de fluido, perda de circulação (2 dias) e repasse/alargamento foram considerados. No caso do poço revestido (ultima fase) foi considerado o evento de partial evacuation espaciado de 6 meses, 15 anos e 30 anos.
+
+* **Caso B**:  Este caso consiste de quatro revestimentos: um condutor (30 pol), um revestimento de superficie (20 pol), um revestimento intermediario (13.375) e um revestimento de produção (10.750 pol). A litologia esta composta principalmente de uma intercalação de sais (Halita-Anidrita-Taquidrita). A tensão de sobrecarga no topo do sal é de 11.63 ppg e na base de 14.06 ppg. A temperatura no fundo do mar é de 4 C, no topo do sal de 50 C e na base de 89.7 C . Para o poço aberto os eventos de troca de fluido, perda de circulação (2 dias) e repasse/alargamento foram considerados. No caso do poço revestido (ultima fase) foi considerado o evento de partial evacuation espaciado de 6 meses, 15 anos e 30 anos.
+
+
+
+
+
+
+As profundidades das análises para cada um dos casos são apresentadas na figura 1. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
 
 ![Profundidades das analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/h_analises.png)
 
 Figura 1: Profundidades das análises relacionandas a cada caso
+
+
+
+
 
 # Fase 2: Análises Paramétricas dos módulos matemáticos (KERNEL)
 Nesta fase será realizada uma analise paramétrica de cada um dos casos base com  o objetivo de testar as funcionalidades do software. Para isso, foram identificadas a relações que existem entre os itens do plugin. Estas relações estão divididas em 4 subgrupos: Revestimentos, Litologia-geopressões, Eventos e Análises.
