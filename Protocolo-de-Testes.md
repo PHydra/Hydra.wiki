@@ -10,6 +10,8 @@ Nesta fase inicial, o plugin será testado com quatro casos reais, cada um para 
 
 ![Esquemas de poço](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/Esquemas%20de%20po%C3%A7o_completo.png)
 
+Figura 1: Esquemas de poço
+
 A seguir será apresentado um resumo das principais suposições realizadas para cada caso.
 
 * **Caso A**:  Este caso consiste de cinco revestimentos: um condutor (30 pol), um revestimento de superficie (20 pol) e tres revestimentos de produção (13.625-9.875-7 pol). A litologia esta composta principalmente de folheho, marga, carbonato e sal (Halita). A tensão de sobrecarga no topo do sal é de 16.11 ppg e na base de 16.25 ppg. A temperatura no fundo do mar é de 26.6 C, no topo do sal de 110 C e na base do sal de 114 C. Para o poço aberto os eventos de troca de fluido, perda de circulação (2 dias) e repasse/alargamento foram considerados. No caso do poço revestido (ultima fase) foi considerado o evento de partial evacuation espaciado de 6 meses, 15 anos e 30 anos.
@@ -21,11 +23,11 @@ A seguir será apresentado um resumo das principais suposições realizadas para
 
 
 
-As profundidades das análises para cada um dos casos são apresentadas na figura 1. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
+As profundidades das análises para cada um dos casos são apresentadas na figura 2. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
 
 ![Profundidades das analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/h_analises.png)
 
-Figura 1: Profundidades das análises relacionandas a cada caso
+Figura 2: Profundidades das análises relacionandas a cada caso
 
 
 
@@ -34,20 +36,20 @@ Figura 1: Profundidades das análises relacionandas a cada caso
 # Fase 2: Análises Paramétricas dos módulos matemáticos (KERNEL)
 Nesta fase será realizada uma analise paramétrica de cada um dos casos base com  o objetivo de testar as funcionalidades do software. Para isso, foram identificadas a relações que existem entre os itens do plugin. Estas relações estão divididas em 4 subgrupos: Revestimentos, Litologia-geopressões, Eventos e Análises.
 
-O primeiro subgrupo é dos revestimentos, formado pelos itens: tubos, seção  transversal, cimentos e tubos e sapatas. A figura 2 apresenta as suposições realizadas para cada caso. 
+O primeiro subgrupo é dos revestimentos, formado pelos itens: tubos, seção  transversal, cimentos e tubos e sapatas. A figura 3 apresenta as suposições realizadas para cada caso. 
 
 
 ![Revestimentos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Revestimentos.png)
 
-Figura 2: Análises paramétricas dos revestimentos
+Figura 3: Análises paramétricas dos revestimentos
 
-O segundo subgrupo é das rochas e as geopressões, formado pelos itens: rochas, litologia e geopressões (figura 3)
+O segundo subgrupo é das rochas e as geopressões, formado pelos itens: rochas, litologia e geopressões (figura 4)
 
 ![Litologia_geopressões](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Rochas_Geopress%C3%B5es.png)
 
-Figura 3: Análises paramétricas da litologia e as geopressões
+Figura 4: Análises paramétricas da litologia e as geopressões
 
-O terceiro subgrupo é dos eventos, formado somente pelo item eventos (figura 4)
+O terceiro subgrupo é dos eventos, formado somente pelo item eventos (figura 5)
 
 ![Eventos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Eventos.png)
 
