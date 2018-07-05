@@ -5,12 +5,12 @@ O protocolo de testes do Hydra está dividido em três fases:
 * Fase 3: Análises de eventos na interface gráfica (GUI).
 
 # Fase 1: Análises dos Casos Base
-Nesta fase inicial, o plugin será testado com quatro casos reais, cada um para um tempo total de 30 anos. Os esquemas de poço são apresentados na figura 1. Estes esquemas apresentam o detalhe da litoliga os revestimentos e as profunidades de assentamento das sapatas.
+Nesta fase inicial, o plugin será testado com quatro casos reais, cada um para um tempo total de 30 anos. Os esquemas de poço são apresentados na figura 1.1. Estes esquemas apresentam o detalhe da litoliga os revestimentos e as profunidades de assentamento das sapatas.
 
 
 ![Esquemas de poço](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/Esquemas%20de%20po%C3%A7o_completo.png)
 
-Figura 1: Esquemas de poço
+Figura 1.1: Esquemas de poço
 
 A seguir será apresentado um resumo das principais suposições realizadas para cada caso.
 
@@ -23,11 +23,11 @@ A seguir será apresentado um resumo das principais suposições realizadas para
 
 
 
-As profundidades das análises para cada um dos casos são apresentadas na figura 2. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
+As profundidades das análises para cada um dos casos são apresentadas na figura 1.2. Estas profundidades foram escolhidas com base em três critérios: topo e base do sal, sapatas e rochas com elevada fluência (Taquidrita e Carnalita).
 
 ![Profundidades das analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/h_analises.png)
 
-Figura 2: Profundidades das análises relacionandas a cada caso
+Figura 1.2: Profundidades das análises relacionandas a cada caso
 
 
 
@@ -39,46 +39,49 @@ Nesta fase será realizada uma analise paramétrica de cada um dos casos base co
 
 
 ### Fase 2.1: Análises Paramétricas dos Revestimentos:
-O primeiro subgrupo é dos revestimentos, formado pelos itens: tubos, seção  transversal, cimentos e tubos e sapatas. A figura 3 apresenta as suposições que serão realizadas para cada caso. 
+A figura 2.1 apresenta a matriz de seções que serão analisadas para cada um dos casos.
+
+![Seções Analisadas](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/KERNEL/Se%C3%A7%C3%B5es_analises.png)
+
+Figura 2.1: Seções analisadas
+
+ 
+Alem das seções é necessario realizar algumas outas supocições nas simulaçãoes apresentadas na figura 2.2
+
+![Revestimentos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/KERNEL/Revestimentos.png)
+
+Figura 2.2: Análises paramétricas dos revestimentos
 
 
-![Revestimentos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Revestimentos.png)
-
-Figura 3: Análises paramétricas dos revestimentos
 
 
-As seções que serão analisadas para cada um dos casos são apresentadas na figura 4.
-
-![Seções analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Se%C3%A7%C3%B5es_analises.png)
-
-Figura 4: Seções analisadas
 
 ### Fase 2.2: Análises Paramétricas da Litologia-Geopressões
-O segundo subgrupo é das rochas e as geopressões, formado pelos itens: rochas, litologia e geopressões (figura 4)
+O segundo subgrupo é das rochas e as geopressões, formado pelos itens: rochas, litologia e geopressões (figura 2.3)
 
-![Litologia_geopressões](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Rochas_Geopress%C3%B5es.png)
+![geopressões](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/KERNEL/Rochas_Geopress%C3%B5es.png)
 
-Figura 4: Análises paramétricas da litologia e as geopressões
+Figura 2.3: Análises paramétricas da litologia e as geopressões
 
 ### Fase 2.3: Análises Paramétricas dos Eventos
-O terceiro subgrupo é dos eventos, formado somente pelo item eventos (figura 5)
+O terceiro subgrupo é dos eventos, formado somente pelo item eventos (figura 2.4)
 
-![Eventos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Eventos.png)
+![Eventos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/KERNEL/Eventos.png)
 
-Figura 5: Análises paramétricas dos eventos
+Figura 2.4: Análises paramétricas dos eventos
 
 ### Fase 2.2: Análises Paramétricas das Análises
-O quarto subgrupo é das análises, formado somente pelo item análises (figura 6)
+O quarto subgrupo é das análises, formado somente pelo item análises (figura 2.5)
 
-![Analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Analises.png)
+![analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/KERNEL/Analises.png)
 
-Figura 6: Análises paramétricas das análises
+Figura 2.5: Análises paramétricas das análises
 
-Salienta-se que em cada caso será realizada uma unica analise, desta forma evitam-se testes muito extensos. Alem disso, para cada caso analisado o restante das condições iniciais serão mantidas conforme foram especificadas no correspondente caso base. Dessa forma no total teremos 16 análises/caso base num total de 64 (16*4) analises simuladas. As profundidades destas análises são apresentadas na figura 7.
+Salienta-se que em cada caso será realizada uma unica analise, desta forma evitam-se testes muito extensos. Alem disso, para cada caso analisado o restante das condições iniciais serão mantidas conforme foram especificadas no correspondente caso base. Dessa forma no total teremos 16 análises/caso base num total de 64 (16*4) analises simuladas. As profundidades destas análises são apresentadas na figura 2.6.
 
-![h das analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/h_analises.png)
+![analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/Casos%20Base/KERNEL/h_analises.png)
 
-Figura 7: Profundidades das analises
+Figura 2.6: Profundidades das analises
 
 # Fase 3: Análises de Eventos na Interface Gráfica (GUI)
 Nesta fase será testada a interface gráfica. Os testes estão divididos em dois grandes grupos: Testes relacionados aos eventos dos botões e testes relacionados à comunicação de dados na interface.
