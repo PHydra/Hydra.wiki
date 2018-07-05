@@ -36,25 +36,38 @@ Figura 2: Profundidades das análises relacionandas a cada caso
 # Fase 2: Análises Paramétricas dos módulos matemáticos (KERNEL)
 Nesta fase será realizada uma analise paramétrica de cada um dos casos base com  o objetivo de testar as funcionalidades do software. Para isso, foram identificadas a relações que existem entre os itens do plugin. Estas relações estão divididas em 4 subgrupos: Revestimentos, Litologia-geopressões, Eventos e Análises.
 
-O primeiro subgrupo é dos revestimentos, formado pelos itens: tubos, seção  transversal, cimentos e tubos e sapatas. A figura 3 apresenta as suposições realizadas para cada caso. 
+
+
+### Fase 2.1: Análises Paramétricas dos Revestimentos:
+O primeiro subgrupo é dos revestimentos, formado pelos itens: tubos, seção  transversal, cimentos e tubos e sapatas. A figura 3 apresenta as suposições que serão realizadas para cada caso. 
 
 
 ![Revestimentos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Revestimentos.png)
 
 Figura 3: Análises paramétricas dos revestimentos
 
+
+As seções que serão analisadas para cada um dos casos são apresentadas na figura 4.
+
+![Seções analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Se%C3%A7%C3%B5es_analises.png)
+
+Figura 4: Seções analisadas
+
+### Fase 2.2: Análises Paramétricas da Litologia-Geopressões
 O segundo subgrupo é das rochas e as geopressões, formado pelos itens: rochas, litologia e geopressões (figura 4)
 
 ![Litologia_geopressões](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Rochas_Geopress%C3%B5es.png)
 
 Figura 4: Análises paramétricas da litologia e as geopressões
 
+### Fase 2.3: Análises Paramétricas dos Eventos
 O terceiro subgrupo é dos eventos, formado somente pelo item eventos (figura 5)
 
 ![Eventos](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Eventos.png)
 
 Figura 5: Análises paramétricas dos eventos
 
+### Fase 2.2: Análises Paramétricas das Análises
 O quarto subgrupo é das análises, formado somente pelo item análises (figura 6)
 
 ![Analises](https://github.com/PHydra/Hydra/blob/master/Figuras/Protocolo%20de%20Testes/KERNEL/Analises.png)
